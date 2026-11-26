@@ -85,23 +85,23 @@
     },
 
     "cbc_enhanced_shells:he_shot_mk1": {
-      "copy": "createbigcannons:he_shot",
+      "copy": "createbigcannons:he_shell",
       "mass_multiplier": 1.1
     },
     "cbc_enhanced_shells:he_shot_mk2": {
-      "copy": "createbigcannons:he_shot",
+      "copy": "createbigcannons:he_shell",
       "mass_multiplier": 1.2
     },
     "cbc_enhanced_shells:he_shot_mk3": {
-      "copy": "createbigcannons:he_shot",
+      "copy": "createbigcannons:he_shell",
       "mass_multiplier": 1.3
     },
     "cbc_enhanced_shells:he_shot_mk4": {
-      "copy": "createbigcannons:he_shot",
+      "copy": "createbigcannons:he_shell",
       "mass_multiplier": 1.4
     },
     "cbc_enhanced_shells:he_shot_mk5": {
-      "copy": "createbigcannons:he_shot",
+      "copy": "createbigcannons:he_shell",
       "mass_multiplier": 1.5
     },
 

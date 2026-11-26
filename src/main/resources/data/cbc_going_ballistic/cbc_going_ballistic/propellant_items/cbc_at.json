@@ -11,12 +11,12 @@
       "case_mass": 0.0
     },
 
-    "cbc_at:solid_shot_cartridge": {
+    "cbc_at:solid_cartridge": {
       "type": "powder_charge",
       "charge_equivalents": 1.0,
       "velocity_multiplier": 1.08
     },
-    "cbc_at:solid_shot_caseless": {
+    "cbc_at:solid_caseless": {
       "type": "powder_charge",
       "charge_equivalents": 1.5,
       "case_mass": 0.0
