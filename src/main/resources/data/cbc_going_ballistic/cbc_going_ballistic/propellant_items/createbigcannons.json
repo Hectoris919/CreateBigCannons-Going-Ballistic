@@ -24,10 +24,10 @@
       "type": "big_cannon_cartridge",
       "charge_equivalents": 4.0
     },
-    "createbigcannons:autocannon_cartridge{components:{\"createbigcannons:projectile\":[{item:{count:1,id:\"createbigcannons:flak_autocannon_round\"}]}}}": {
+    "createbigcannons:autocannon_cartridge{components:{\"createbigcannons:projectile\":[{item:{count:1,id:\"createbigcannons:flak_autocannon_round\"}}]}}": {
       "type": "autocannon_cartridge"
     },
-    "createbigcannons:autocannon_cartridge{components:{\"createbigcannons:projectile\":[{item:{count:1,id:\"createbigcannons:ap_autocannon_round\"}]}}}": {
+    "createbigcannons:autocannon_cartridge{components:{\"createbigcannons:projectile\":[{item:{count:1,id:\"createbigcannons:ap_autocannon_round\"}}]}}": {
       "type": "autocannon_cartridge"
     },
     "createbigcannons:machine_gun_round": {
